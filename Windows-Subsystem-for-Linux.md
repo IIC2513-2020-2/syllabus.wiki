@@ -15,5 +15,5 @@ De todos modos, a pesar de no ser el método que recomendamos, algunos tips para
      - Al iniciar el proyecto con el comando ```yarn dev``` o ```yarn start```, en una partición "ext4" nativa de WSL, el proyecto se va a compilar rapidamente, mientras que si utilizas ```/mnt/<letra de disco>```, se va a demorar, según nuestras pruebas, aproximadamente 37 segundos en compilar.
 - Utilizar el IDLE [Visual Studio Code](https://code.visualstudio.com/).
 	- Al ser de Microsoft incluye unas opciones que se integran muy bien con WSL, como abrir el directorio donde se encuentra el proyecto si utilizaron los directorios nativos (A estos directorios nativos no se puede acceder con metodos convencionales ya que utilizan particiones "ext4").
-	- Permite utilizar el ambiente de WSL, lo que permite utilizar librerias como Eslint.
+	- Al utilizar el ambiente de WSL, permite usar librerias como Eslint.
 - Correr [PostgreSQL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-database) en el mismo WSL.
