@@ -1,5 +1,5 @@
 # Windows Subsystem for Linux
-Otra opción (no tan recomendada) es usar Windows Subsystem for Linux (o WSL). Esta es una capa de comptabilidad para "correr" un ambiente de desarrollo basado en alguna distribución de Linux disponible para WSL.
+Otra opción (no tan recomendada) es usar Windows Subsystem for Linux (o WSL). Esta es una capa de compatibilidad para "correr" un ambiente de desarrollo basado en alguna distribución de Linux disponible para WSL.
 
 Si bien para este método hemos hecho algunas pruebas, y un proyecto utilizando el "template" del curso ha logrado correr de manera correcta, no sabemos cómo se comportaría en un proyecto a gran escala, por lo que no podemos asegurar que es un método que va a funcionar de manera esperada.
 
