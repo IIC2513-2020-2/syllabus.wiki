@@ -1,6 +1,34 @@
-# El template
+# Primeros pasos
 
-Tanto el proyecto que iremos desarrollando en clases como los proyectos que realizarán ustedes estarán basados en un _template_ utilizando [koa](http://koajs.com/). Esto es el equivalente a un generador de aplicaciones como `rails new`, que les proveerá de un set de paquetes que funcionen bien en conjunto y de una estructura de cómo y dónde escribir su código.
+Tanto la aplicación web ejemplo que iremos desarrollando en clases como los proyectos que realizarán ustedes estarán basados en un _template_ utilizando [koa](http://koajs.com/). Esto es el equivalente a un generador de aplicaciones como `rails new` (para quienes estén familiarizados), que les proveerá de un set de paquetes que funcionen bien en conjunto y de una estructura de cómo y dónde escribir su código.
+
+En primer lugar, asegúrate de tener una versión de Node.js compatible con el template (10.x o 12.x). La versión LTS actual es la `12.18.3`. Si instalaste `nvm`, puedes ejecutar lo siguiente:
+
+```sh
+nvm install 12.18.3
+```
+
+Luego debes instalar la herramienta Yeoman y el template mismo:
+
+```sh
+npm install -g yo
+npm install -g @iic2513/generator-template
+```
+
+Es recomendable además tener instalado el package manager Yarn. Para crear una aplicación utilizando el template, sólo basta con elegir un nombre y ejecutar lo siguiente (reemplazando `app-name` por el nombre que hayas elegido):
+
+```sh
+yo @iic2513/template app-name
+```
+
+Sigue las instrucciones en consola. Luego puedes moverte a la raíz de la aplicación y asegurarte de estar utilizando la versión de Node correcta para ejecutar la aplicación:
+
+```sh
+cd app-name
+nvm use
+```
+
+# El template
 
 El _template_ tiene una serie de archivos en el directorio raíz que configuran aspectos generales del proyecto pero que normalmente no deberían necesitar alterar. Su trabajo estará concentrado principalmente dentro del directorio `src`. A continuación explicaremos cada uno de los archivos y directorios dentro de `src`.
 
@@ -48,7 +76,7 @@ Si la aplicación que construyen requiere, además de una estructura de base de 
 
 Cuando quieran que los recursos disponibles en su aplicación tengan una representación que pueda ser _rendereada_ en _browsers_ necesitarán de este directorio. Aquí podrán incluir todos los _templates_ que generarán contenido HTML con ayuda de los datos provistos por sus _routers_. La recomendación es organizarlos en sub-directorios por cada _router_ que tengan.
 
-# ¿Cómo empezar?
+# ¿Cómo empezar el desarrollo?
 
 ## Base de datos
 
